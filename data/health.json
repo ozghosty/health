@@ -1,6 +1,6 @@
 {
   "repo": "ozghosty/health",
-  "updated": "2026-12-27T23:29:25Z",
+  "updated": "2026-12-29T02:45:41Z",
   "days": [
     {"date":"2025-10-30","restingHr":66,"hrv":88,"spo2":96.8,"breathingRate":16.8,"steps":9828},
     {"date":"2025-10-31","restingHr":63,"steps":10355,"sleepHrs":7.2,"deepMin":88,"remMin":77,"lightMin":268,"awakeMin":16},
@@ -395,6 +395,7 @@
     {"date":"2026-12-25","restingHr":65,"hrv":65,"breathingRate":16.2,"steps":9561,"sleepHrs":8.1,"deepMin":61,"remMin":73,"lightMin":350,"awakeMin":26,"maxHr":101,"minHr":51,"spo2":96.7},
     {"date":"2026-12-26","restingHr":64,"hrv":57,"breathingRate":15.6,"steps":15072,"sleepHrs":8.1,"deepMin":80,"remMin":115,"lightMin":288,"awakeMin":39,"maxHr":127,"minHr":50,"spo2":96.1},
     {"date":"2026-12-27","restingHr":66,"hrv":37,"breathingRate":16.8,"steps":16741,"sleepHrs":8.4,"deepMin":93,"remMin":97,"lightMin":312,"awakeMin":27,"maxHr":134,"minHr":55,"spo2":97},
-    {"date":"2026-12-28","restingHr":65,"hrv":50,"breathingRate":16,"steps":5446,"sleepHrs":9.1,"deepMin":86,"remMin":79,"lightMin":378,"awakeMin":19,"maxHr":116,"minHr":50}
+    {"date":"2026-12-28","restingHr":65,"hrv":50,"breathingRate":16,"steps":11282,"sleepHrs":9.1,"deepMin":86,"remMin":79,"lightMin":378,"awakeMin":19,"maxHr":116,"minHr":50,"spo2":98.9},
+    {"date":"2026-12-29","restingHr":64,"hrv":56,"breathingRate":17.4,"steps":720,"sleepHrs":7.8,"deepMin":63,"remMin":73,"lightMin":335,"awakeMin":27,"maxHr":94,"minHr":50}
   ]
 }
